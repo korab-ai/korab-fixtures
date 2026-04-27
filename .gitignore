@@ -1,0 +1,13 @@
+# Local scratch from running fixtures:load
+.fixtures-tmp/
+*.log
+.DS_Store
+
+# Editor cruft
+.idea/
+.vscode/
+*.swp
+
+# Never check in raw captures from a live machine before scrubbing
+*.unscrubbed
+*.unscrubbed.*
