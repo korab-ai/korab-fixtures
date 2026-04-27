@@ -1,0 +1,39 @@
+{
+  "event": "push",
+  "payload": {
+    "ref": "refs/heads/main",
+    "before": "0000000000000000000000000000000000000000",
+    "after": "0a44fe272512a8a6f7f1f8b492a7faad4430272d",
+    "created": false,
+    "deleted": false,
+    "forced": false,
+    "repository": {
+      "id": 100234567,
+      "full_name": "fixture-org/handler-fixture",
+      "name": "handler-fixture",
+      "owner": { "login": "fixture-org" },
+      "default_branch": "main"
+    },
+    "installation": { "id": 90234567 },
+    "commits": [
+      {
+        "id": "0a44fe272512a8a6f7f1f8b492a7faad4430272d",
+        "message": "refactor: extract withRetry helper\n\nReplace two duplicated retry loops in callA/callB with a single\nwithRetry() wrapper. Equivalent semantics, less duplication.\n\nEntire-Checkpoint: ckpt-abandoned-0001",
+        "timestamp": "2026-04-26T19:10:05Z",
+        "author": {
+          "name": "fixture author",
+          "email": "fixture-bbbbbbbb@fixtures.korab.ai"
+        }
+      }
+    ],
+    "head_commit": {
+      "id": "0a44fe272512a8a6f7f1f8b492a7faad4430272d",
+      "message": "refactor: extract withRetry helper\n\nReplace two duplicated retry loops in callA/callB with a single\nwithRetry() wrapper. Equivalent semantics, less duplication.\n\nEntire-Checkpoint: ckpt-abandoned-0001",
+      "timestamp": "2026-04-26T19:10:05Z",
+      "author": {
+        "name": "fixture author",
+        "email": "fixture-bbbbbbbb@fixtures.korab.ai"
+      }
+    }
+  }
+}

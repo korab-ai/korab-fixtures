@@ -1,0 +1,25 @@
+{
+  "cli_version": "entire-cli/1.4.2",
+  "checkpoint_id": "ckpt-abandoned-0001",
+  "strategy": "feature-branch",
+  "branch": "main",
+  "checkpoints_count": 2,
+  "files_touched": [
+    "src/handler.ts"
+  ],
+  "sessions": [
+    {
+      "metadata": "0/metadata.json",
+      "transcript": "0/full.jsonl",
+      "content_hash": "sha256:abandoned-session-fixture",
+      "prompt": "0/prompt.md"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 5212,
+    "output_tokens": 924,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 4100,
+    "api_call_count": 4
+  }
+}
