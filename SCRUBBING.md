@@ -14,10 +14,12 @@ The following are stripped from transcripts, checkpoint payloads, webhook bodies
 
 | Class | Pattern (illustrative) | Replacement |
 | --- | --- | --- |
-| GitHub tokens | `gh[pousr]_[A-Za-z0-9]{36,}` | `gh_REDACTED` |
+| GitHub tokens (classic) | `gh[pousr]_[A-Za-z0-9]{36,}` | `gh_REDACTED` |
+| GitHub fine-grained PATs | `github_pat_[A-Za-z0-9_]{22,}` | `github_pat_REDACTED` |
 | GitHub App JWT | `eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+` | `JWT_REDACTED` |
 | Anthropic keys | `sk-ant-[A-Za-z0-9_-]{20,}` | `sk-ant-REDACTED` |
-| OpenAI keys | `sk-[A-Za-z0-9]{32,}` | `sk-REDACTED` |
+| OpenAI keys (classic) | `sk-[A-Za-z0-9]{32,}` | `sk-REDACTED` |
+| OpenAI project / service-account keys | `sk-(proj\|svcacct)-[A-Za-z0-9_-]{20,}` | `sk-REDACTED` |
 | AWS access keys | `AKIA[0-9A-Z]{16}` | `AKIA_REDACTED` |
 | AWS secret keys | `aws_secret_access_key\s*[:=]\s*["']?[A-Za-z0-9/+=]{40}["']?` | `aws_secret_access_key=REDACTED` |
 | Generic bearer | `Authorization:\s*Bearer\s+\S+` | `Authorization: Bearer REDACTED` |
